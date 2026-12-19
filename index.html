@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mark Neil N. Galvez — Player 1</title>
+<meta name="description" content="Mark Neil N. Galvez — Backend Developer and BS Information Technology student. Retro arcade-style portfolio.">
+<meta name="theme-color" content="#0b0b1e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%95%B9%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/hud.css">
+<link rel="stylesheet" href="css/title.css">
+<link rel="stylesheet" href="css/player.css">
+<link rel="stylesheet" href="css/stages.css">
+<link rel="stylesheet" href="css/quests.css">
+<link rel="stylesheet" href="css/contact.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<canvas id="stars"></canvas><div id="crt"></div>
+<header id="hud"><a class="logo" href="#start">MNG</a>
+<nav><a href="#player">PLAYER</a><a href="#stages">STAGES</a><a href="#quests">QUESTS</a><a href="#continue">CONTINUE</a></nav>
+<div class="hr"><span id="xp">XP 000000</span><button class="btn sm" id="snd" aria-pressed="false">SFX OFF</button></div></header>
+<main>
+<section id="start">
+  <p class="f blink" style="font-size:.6rem;color:var(--y)">© 2026 · 1 PLAYER</p>
+  <h1>MARK NEIL<br>N. GALVEZ</h1>
+  <p class="role">BACKEND DEVELOPER / IT STUDENT</p>
+  <p class="sub">I build the systems behind the screen.</p>
+  <a class="btn big blink" href="#player" id="go">▶ PRESS START</a>
+  <div class="hint">OR PRESS ENTER · ↓ SCROLL</div>
+</section>
+<section id="player"><h2 class="st rv">PLAYER 1</h2>
+  <div class="g2">
+    <div class="px hero rv"><div class="frame"><img src="assets/images/profile.webp" alt="Mark Neil N. Galvez in his Holy Cross of Davao College blazer"></div><div class="f">MARK NEIL</div></div>
+    <div class="px rv">
+      <div class="stat"><b>CLASS</b><span>Backend Developer</span></div>
+      <div class="stat"><b>SIDE CLASS</b><span>Full-stack, when a project needs it</span></div>
+      <div class="stat"><b>GUILD</b><span>Holy Cross of Davao College</span></div>
+      <div class="stat"><b>PROGRAM</b><span>BS Information Technology</span></div>
+      <div class="stat"><b>PROJECTS</b><span>4 stages cleared</span></div>
+    </div>
+  </div>
+  <h3 class="f rv">INVENTORY</h3><div class="inv rv" id="inv"></div>
+</section>
+<section id="stages"><h2 class="st rv">SELECT STAGE</h2>
+  <div class="sel rv"><div id="stlist" role="tablist" aria-label="Projects"></div><div id="detail" class="px" aria-live="polite"></div></div>
+</section>
+<section id="quests"><h2 class="st rv">QUEST LOG</h2><div id="ql"></div></section>
+<section id="continue"><h2 class="st rv">CONTINUE?</h2>
+  <div class="cd" id="cd">9</div>
+  <p class="rv" style="font-size:1.7rem">Insert coin to start a conversation.</p>
+  <a class="btn big" href="mailto:galvezmarkneil@gmail.com">✉ INSERT COIN (EMAIL)</a>
+  <a class="btn big alt" href="https://github.com/MarkNeilGalvez" target="_blank" rel="noopener">GITHUB ↗</a>
+</section>
+</main>
+<footer>© 2026 MARK NEIL N. GALVEZ · THANKS FOR PLAYING</footer>
+<div id="toast" role="status"></div><div id="lb"><img alt=""></div>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/inventory.js"></script>
+<script src="js/stages.js"></script>
+<script src="js/quests.js"></script>
+<script src="js/lightbox.js"></script>
+<script src="js/interactions.js"></script>
+<script src="js/stars.js"></script>
+</body>
+</html>

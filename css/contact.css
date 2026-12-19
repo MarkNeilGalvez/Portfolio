@@ -1,0 +1,5 @@
+/* Continue screen and footer */
+/* continue */
+#continue{text-align:center;padding-bottom:16vh}
+.cd{font:clamp(4rem,14vw,9rem) 'Press Start 2P';color:var(--p);text-shadow:6px 6px 0 #000;margin:10px 0}
+footer{text-align:center;padding:30px 6vw 50px;font:.55rem/2 'Press Start 2P';color:#8c8cc0}

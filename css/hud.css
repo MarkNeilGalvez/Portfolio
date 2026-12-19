@@ -1,0 +1,6 @@
+/* Top bar: logo, navigation, XP score */
+/* hud */
+#hud{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:60;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 4vw;background:#0b0b1ee6;border-bottom:4px solid var(--ink)}
+#hud .logo{font:.8rem 'Press Start 2P';color:var(--g)}
+#hud nav{display:flex;gap:18px;font:.55rem 'Press Start 2P'}#hud nav a:hover{color:var(--y)}
+.hr{display:flex;gap:12px;align-items:center;font:.6rem 'Press Start 2P';color:var(--y)}

@@ -1,0 +1,9 @@
+/* Title screen */
+/* title */
+#start{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+#start h1{font:clamp(1.8rem,6.4vw,4.6rem)/1.15 'Press Start 2P';margin:2vh 0;text-shadow:4px 4px 0 var(--p),8px 8px 0 #000;animation:bob 1.6s steps(2) infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.role{font:clamp(.7rem,1.6vw,1rem) 'Press Start 2P';color:var(--g);line-height:1.7}
+.blink{animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:0}}
+.hint{margin-top:5vh;font:.6rem 'Press Start 2P';color:#8c8cc0}
+.sub{font-size:1.7rem;color:#c9c6ff;margin:10px 0 28px}
